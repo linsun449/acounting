@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_transparent">#00ffffff</color>
+    <color name="color_theme">#ffb6c1</color>
+    <color name="color_label">#FFA726</color>
+
+    <color name="color_income">#2ECC71</color>
+    <color name="color_expense">#E53935</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_blue_600">#FF039BE5</color>
+    <color name="light_blue_900">#FF01579B</color>
+    <color name="light_blue_A200">#FF40C4FF</color>
+    <color name="light_blue_A400">#FF00B0FF</color>
+    <color name="black_overlay">#66000000</color>
+
+    <!-- 类型选择器 -->
+    <color name="type_text_unselected">#757575</color>
+    <color name="type_text_selected">#FFA726</color>
+
+    <color name="type_icon_unselected">#9E9E9E</color>
+    <color name="type_icon_selected">#FFA726</color>
+    <color name="type_icon_tint">#9E9E9E</color>
+</resources>

@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">孙木木记账本</string>
+    <string name="title_activity_main">孙木木记账本</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+    <string name="accessibility_service_description">用于获取微信账单</string>
+    <string name="prompt_format">任务说明：
+    你是一个收支信息提取助手，请从文本中识别每一笔交易，并按照以下规则提取信息：
+    1. 收支：
+       - 如果交易表示支出，标记为 "支出"
+       - 如果交易表示收入，标记为 "收入"
+       - 与收支无关，标记为 "无关"
+    2. 金额：
+       - 提取交易金额（单位元，仅数字），如果文本没有金额，使用 0.00
+    3. 类型：
+       - 精确对应以下分类：
+         支出：
+         "服装", "美妆", "餐饮", "水果", "零食", "居住",
+         "交通", "日用", "家用", "教育", "娱乐", "健康",
+         "电子", "恋爱"
+         收入：
+         "工资", "奖金", "红包", "兼职"
+       - 如果无法归类，使用 "---"
+    4. 描述：
+       - 如果文本中无法提取描述 使用 "---"
+    5. 输出格式：
+       - 返回严格 字典
+       - 字典必须包含：收支、金额、类型、描述
+    示例输入：你有一笔20元的支出, 点击查看。
+    示例输出：
+    {
+        "收支": "支出",
+        "金额": 20,
+        "类型": "---",
+        "描述": "支出消息提示"
+    }
+    示例输入：买衬衫花了150元。
+    示例输出：
+    {
+        "收支": "支出",
+        "金额": 150,
+        "类型": "服装",
+        "描述": "买衬衫"
+    }
+
+    请根据下面文本提取收支信息：
+    %1$s</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

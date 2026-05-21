@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Widget.MuMuAccounting.Button" parent="Widget.MaterialComponents.Button">
+        <!-- 背景颜色 -->
+        <item name="backgroundTint">#ffb6c1</item>
+        <!-- 文字颜色 -->
+        <item name="android:textColor">@color/color_on_primary</item>
+        <!-- 字体 -->
+        <item name="android:textStyle">bold</item>
+        <!-- 圆角 -->
+        <item name="cornerRadius">12dp</item>
+        <!-- 内边距 -->
+        <item name="android:paddingVertical" tools:targetApi="o">10dp</item>
+        <item name="android:paddingHorizontal" tools:targetApi="o">16dp</item>
+        <!-- 水波纹点击效果 -->
+        <item name="rippleColor">#ffcfcf</item>
+        <!-- 高度 -->
+        <item name="android:minHeight">48dp</item>
+        <!-- 阴影（Material风格的elevation） -->
+        <item name="elevation">4dp</item>
+    </style>
+</resources>

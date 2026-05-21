@@ -1,0 +1,18 @@
+<!-- res/drawable/item_background_selector.xml -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" /> <!-- 白色背景 -->
+        </shape>
+    </item>
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" /> <!-- 白色背景，与按下状态相同 -->
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" /> <!-- 灰色背景，作为默认状态 -->
+        </shape>
+    </item>
+</selector>

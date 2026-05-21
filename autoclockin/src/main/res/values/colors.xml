@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色 -->
+    <color name="color_primary">#ffb6c1</color>
+    <color name="color_primary_dark">#3700B3</color>
+    <color name="color_on_primary">#FFFFFF</color>
+
+    <!-- 辅助色 -->
+    <color name="color_secondary">#03DAC6</color>
+    <color name="color_on_secondary">#000000</color>
+
+    <!-- 背景 -->
+    <color name="color_background">#FFFFFF</color>
+    <color name="color_on_background">#000000</color>
+
+    <!-- 表面（卡片、对话框） -->
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_on_surface">#000000</color>
+
+    <!-- 错误提示 -->
+    <color name="color_error">#B00020</color>
+    <color name="color_on_error">#FFFFFF</color>
+</resources>
